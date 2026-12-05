@@ -187,3 +187,9 @@ img, video, iframe, svg { max-width:100%; }
 .catering-note{font-size:.68rem;letter-spacing:.11em;opacity:.65;margin-top:1rem}
 @media(max-width:800px){.catering-heading{grid-template-columns:1fr;gap:1rem}.catering-photos{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.catering-photos img{height:270px;object-fit:cover}.catering-feature{padding-top:2rem;padding-bottom:2rem}}
 @media(max-width:480px){.catering-photos{gap:8px}.catering-photos img{height:220px}}
+
+/* Small spacing / wrapping polish for the intro supporting line and longer experience rows */
+.intro-bar .intro-tagline{font:9px var(--mono);letter-spacing:.16em;color:#e0d6d0;margin:0}
+.intro-bar .intro-line{font:9px var(--mono);letter-spacing:.06em;color:#e0d6d0;margin:10px 0 0;line-height:1.7;max-width:54rem}
+.experience-list small{line-height:1.55}
+@media(max-width:760px){.intro-bar .intro-line{letter-spacing:.04em;max-width:none}}
