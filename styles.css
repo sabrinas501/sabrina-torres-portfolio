@@ -193,3 +193,6 @@ img, video, iframe, svg { max-width:100%; }
 .intro-bar .intro-line{font:9px var(--mono);letter-spacing:.06em;color:#e0d6d0;margin:10px 0 0;line-height:1.7;max-width:54rem}
 .experience-list small{line-height:1.55}
 @media(max-width:760px){.intro-bar .intro-line{letter-spacing:.04em;max-width:none}}
+
+.about-onset{margin:0;width:min(100%,220px)}.about-onset img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 30%;display:block}.about-onset figcaption{font:9px var(--mono);letter-spacing:.13em;color:var(--muted);margin-top:8px}
+@media(max-width:760px){.about-onset{width:115px}.about-onset img{aspect-ratio:1}}
